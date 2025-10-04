@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mai's portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+    />
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+  <body>
+    <header>
+      <a href="#" class="logo"> Mai</a>
+      <nav class="navbar">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <section class="home" id="home">
+      <div class="home-content">
+        <h1>Hello, I'm</h1>
+        <h2>Mai Ebrahim</h2>
+        <p>
+          I'm a passionate Front-End Developer dedicated to crafting modern,
+          responsive, and engaging websites that deliver exceptional user
+          experiences. I combine creativity with clean code to bring digital
+          ideas to life.
+        </p>
+        <div class="social-media">
+          <a href="https://www.facebook.com/share/1BbHkmKeDR/"
+            ><i class="bx bxl-facebook"></i
+          ></a>
+          <a href="www.linkedin.com/in/mai-ebrahim-front-end-developer"
+            ><i class="bx bxl-linkedin"></i
+          ></a>
+          <a href="https://github.com/MaiEbrahim2005"
+            ><i class="bx bxl-github"></i
+          ></a>
+        </div>
+        <a href="assets/CV.pdf" download class="btn">Download CV</a>
+      </div>
+
+      <div class="profession-container">
+        <div class="profession-box">
+          <div class="profession" style="--i: 0">
+            <i class="bx bx-code-alt"></i>
+            <h3>Front-End Developer</h3>
+          </div>
+          <div class="profession" style="--i: 1">
+            <i class="bx bx-code-alt"></i>
+            <h3>Front-End Developer</h3>
+          </div>
+          <div class="profession" style="--i: 2">
+            <i class="bx bx-code-alt"></i>
+            <h3>Front-End Developer</h3>
+          </div>
+          <div class="profession" style="--i: 3">
+            <i class="bx bx-code-alt"></i>
+            <h3>Front-End Developer</h3>
+          </div>
+          <div class="circle"></div>
+        </div>
+        <div class="overlay"></div>
+      </div>
+      <div class="home-img">
+        <img src="assets/images/me.png" alt="" />
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div class="about-content">
+        <h2 class="heading">About <span>Me</span></h2>
+        <p>
+          I'm Mai Ebrahim, a Front-End Developer who loves transforming creative
+          ideas into interactive digital experiences. My focus is on clean,
+          responsive, and user-friendly designs. I enjoy bringing concepts to
+          life through modern web technologies like HTML, CSS, and JavaScript.
+        </p>
+        <a href="#projects" class="btn">View Projects</a>
+      </div>
+    </section>
+    <section class="projects" id="projects">
+      <h2 class="heading">Latest <span>Projects</span></h2>
+      <div class="projects-container">
+        <div class="projects-box">
+          <img src="assets/images/p1.png" alt="ToDo List Project" />
+          <div class="projects-layer">
+            <h4>ToDo List App</h4>
+            <p>
+              Interactive To-Do List with login/register features and task
+              persistence using Local Storage.
+            </p>
+            <a href="https://lnkd.in/g93jsFdp" target="_blank"
+              ><i class="bx bx-link-external"></i
+            ></a>
+          </div>
+        </div>
+        <div class="projects-box">
+          <img src="assets/images/p2.png" alt="Cowork Website" />
+          <div class="projects-layer">
+            <h4>Lasy</h4>
+            <p>
+              Modern and responsive Pet Store website showcasing food and
+              accessories for cats and dogs, built with HTML.
+            </p>
+
+            <a href="https://maiebrahim2005.github.io/lasy/" target="_blank"
+              ><i class="bx bx-link-external"></i
+            ></a>
+          </div>
+        </div>
+        <div class="projects-box">
+          <img src="assets/images/p3.png" alt="Flower Shop Website" />
+          <div class="projects-layer">
+            <h4>Flower Shop</h4>
+            <p>
+              A modern, responsive Flower Shop website showcasing products and
+              offers, built with clean HTML and CSS.
+            </p>
+            <a href="https://flowersshop125.netlify.app/" target="_blank"
+              ><i class="bx bx-link-external"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <h2 class="heading">Contact <span>Me</span></h2>
+
+      <form action="#" class="contact-form">
+        <div class="input-box">
+          <input type="text" placeholder="Full Name" required />
+          <input type="email" placeholder="Email Address" required />
+        </div>
+        <div class="input-box">
+          <input type="tel" placeholder="Phone Number" />
+        </div>
+        <textarea
+          name=""
+          id=""
+          cols="30"
+          rows="10"
+          placeholder="Your Message"
+          required
+        ></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
